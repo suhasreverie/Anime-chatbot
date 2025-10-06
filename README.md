@@ -5,7 +5,11 @@ This repository contains a simple command-line chatbot that lets you talk with p
 ## Requirements
 
 - Python 3.8+
-- Optional: an [OpenAI API key](https://platform.openai.com/) in the `OPENAI_API_KEY` environment variable for more natural responses.
+- Optional: An API key for either Groq or OpenAI.
+  - A [Groq API key](https://console.groq.com/) in the `GROQ_API_KEY` environment variable.
+  - An [OpenAI API key](https://platform.openai.com/) in the `OPENAI_API_KEY` environment variable.
+
+If both keys are provided, the chatbot will use Groq.
 
 ## Usage
 
@@ -17,4 +21,4 @@ python anime_chatbot.py
 2. Start chatting!
 3. Type `quit` to exit.
 
-Without an OpenAI key, the bot runs in a simple offline mode and echoes back your messages in reverse.
+Without an API key, the bot runs in a simple offline mode and echoes back your messages in reverse.
